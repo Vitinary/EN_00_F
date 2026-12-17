@@ -1109,6 +1109,11 @@ let en_2000_f = [
 			pack : EN_2000_F_PACK_4,
 			group : "Paris Hilton",
 			song : 'Stars Are Blind (2006)'
+		},
+		{
+			pack : EN_2000_F_PACK_4,
+			group : "Kelly Osbourne",
+			song : 'One Word (2005)'
 		}
 ];
 
